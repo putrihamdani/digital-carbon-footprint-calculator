@@ -1,0 +1,6 @@
+notebook
+voila
+pandas
+psutil
+matplotlib
+ipywidgets
